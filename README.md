@@ -82,6 +82,14 @@ Buduje kompletny formularz jako Google Apps Script Web App: trzy pliki do przekl
 
 Leży w podfolderze [`skills/formularz-apps-script/`](skills/formularz-apps-script/). Obok SKILL.md jest [`PROMPT.md`](skills/formularz-apps-script/PROMPT.md) – ten sam proces jako jeden prompt do wklejenia w czacie, bez skilla.
 
+### Oferta w 10 minut – pięć skilli od zapytania do follow-upu
+
+Paczka dla każdego, kto sprzedaje usługi i za każdym razem wycenia od zera. `/oferta-rdzen` robisz raz: wywiad, z którego wychodzi jeden segment klienta (po stawce efektywnej z obsługą, nie po cenie z faktury), warianty z cenami, termin, gwarancja dowiezienia i test nieporównywalności. Przy każdym zapytaniu idą kolejne cztery: `/oferta-research` (research firmy w obszarze Twojej usługi i werdykt BIERZ / DOPYTAJ / ODDAJ / ODMÓW według Twoich kryteriów), `/oferta-pytania` (do 10 pytań do klienta: mail i pola formularza), `/oferta-propozycja` (argumenty wartości z dowodem, oferta do wysłania, wersja HTML do PDF) i `/oferta-follow-up` (trzy wiadomości na 48 godzin, 7 i 14 dni).
+
+Skille czytają nawzajem swoje pliki w folderze `oferta/` projektu, więc nic nie wklejasz dwa razy. Cen, case'ów i liczb nie zgadują – biorą je z rdzenia i z researchu ze źródłami.
+
+Leży w podfolderze [`skills/oferta-w-10-minut/`](skills/oferta-w-10-minut/), instrukcja w [`INSTALACJA.md`](skills/oferta-w-10-minut/INSTALACJA.md).
+
 ### _shared – polska typografia
 
 Wspólne zasady typograficzne (cudzysłowy „", półpauza, kolejność interpunkcji przy cytatach) plus walidator w Pythonie. Skill humanizacja z niego korzysta.
